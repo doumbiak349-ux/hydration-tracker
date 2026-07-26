@@ -1,0 +1,6 @@
+{
+  "name": "Hydration Tracker",
+  "description": "Daily hydration & exercise water intake tracker with customizable targets, logs, interactive stats, and reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
